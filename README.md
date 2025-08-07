@@ -51,3 +51,5 @@ Other environment agnostic settings can be changed in `config/app.php`.
 The app skeleton uses [Milligram](https://milligram.io/) (v1.3) minimalist CSS
 framework by default. You can, however, replace it with any other library or
 custom styles.
+"# sigetec"  git init git add README.md git commit -m "first commit" git branch -M main git remote add origin https://github.com/antoniojunior-mt/sigetec.git git push -u origin main
+"# sigetec" 
